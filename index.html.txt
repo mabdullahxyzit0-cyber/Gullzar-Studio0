@@ -372,10 +372,10 @@
             .price-card.featured { transform: scale(1); }
         }
     </style>
-</head>
+</head>                                                    
 <body>
 
     <!-- Header -->
     <header>
         <div class="container">
-            <
+            </body>
